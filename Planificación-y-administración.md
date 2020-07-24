@@ -9,3 +9,5 @@ además se implementó en manejo de los archivos Json.
 * En la tercera semana, con el funcionamiento de los archivos Json ya implementado, se inició con el desarrollo del API rest, luego se realizarían pruebas para probar el correcto funcionamiento de este. Al final de esta semana se formaron los metodos de ordenamiento necesarios para las búsquedas dentro de la aplicación móvil.
 
 * En la cuarta semana se continuó trabajando en los métodos de ordenamiento ya que se encontró un problema en uno de ellos y se comenzó con la conexión entre la aplicación móvil y el servidor.
+
+Link del proyecto en Jira: https://joseandres216.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=CT&view=planning.nodetail&selectedIssue=CT-11&issueLimit=100
