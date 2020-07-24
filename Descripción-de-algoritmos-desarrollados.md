@@ -6,3 +6,6 @@ El algoritmo mostrado anteriormente, fue utilizado para encontrar usuarios o emp
 ![searches](https://user-images.githubusercontent.com/42503164/88359090-a219a200-cd2e-11ea-8833-5ef385c4115b.png)
 Para las búsquedas en el servidor, se implementó el algoritmo anterior, el cual recorre el árbol nivel por nivel, buscando posibles matches, utilizando expresiones regulares (regex) para determinar los matches, la condición de parada será cuando la cola se encuentre ya vacía (se acaba el árbol) o en el caso en que ya el contador llega a 0 e indica que se llenó la lista de resultados con la máxima cantidad de matches.
 El algoritmo fue implementado también para la búsqueda de empresas y usuarios, para este último, se realizó la variante de recorrer el algoritmo dos veces, la primera buscando solamente los matches que son chefs, y la segunda vez, los demás resultados.
+
+# API REST: 
+![userSign](https://user-images.githubusercontent.com/42503164/88359403-b611d380-cd2f-11ea-982b-b8efcb83a172.png)
