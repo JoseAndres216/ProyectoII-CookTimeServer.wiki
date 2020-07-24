@@ -8,4 +8,5 @@ Para las búsquedas en el servidor, se implementó el algoritmo anterior, el cua
 El algoritmo fue implementado también para la búsqueda de empresas y usuarios, para este último, se realizó la variante de recorrer el algoritmo dos veces, la primera buscando solamente los matches que son chefs, y la segunda vez, los demás resultados.
 
 # API REST: 
-![userSign](https://user-images.githubusercontent.com/42503164/88359403-b611d380-cd2f-11ea-982b-b8efcb83a172.png)
+![userSign](https://user-images.githubusercontent.com/42503164/88359491-07ba5e00-cd30-11ea-9748-b0a6f7a62188.png)
+Al ser este un proyecto cliente-servidor, para conectar la parte cliente con la parte servidor, se utilizó un modelo REST, que significa _"Representational State Transfer"_, para nuestro API REST, se usó la librería de Java llama JAX-RS, montada en un servidor provisto por la librería GlassFish 5.0, la cual permite el despliegue de la aplicación en una red LAN (Local Area Network), mediante el acceso al puerto 8080 de la máquina en la que se ejecuta el programa. En el ejemplo anterior se muestra el código utilizado para responder a la solicitud de un cliente móvil de crear un usuario.
