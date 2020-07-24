@@ -1,1 +1,3 @@
-hasta la proxima
+# 1. Algoritmo utilizado para encontrar usuarios registrados: 
+![FindUsers](https://user-images.githubusercontent.com/42503164/88358614-db511280-cd2c-11ea-9242-e04b028a359f.png)
+El algoritmo mostrado anteriormente, fue utilizado para encontrar usuarios o empresas registradas en el servidor, un detalle importante, es el parámetro de tipo bool que recibe el método, pues este indica si el algoritmo trabajará sobre el árbol de los usuarios (BST) o en de las empresas (Splay), esto permite la reutilización del código, pues evita tener un algoritmo de búsqueda para cada estructura por separado. Este algoritmo se basa en la teoría del funcionamiento de los árboles binários de búsqueda, donde en cada comparación se elige izquierda o derecha, y se descartan la mitad de los elementos sin evaluar.
