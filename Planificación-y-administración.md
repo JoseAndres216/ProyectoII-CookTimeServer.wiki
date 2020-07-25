@@ -10,4 +10,6 @@ además se implementó en manejo de los archivos Json.
 
 * En la cuarta semana se continuó trabajando en los métodos de ordenamiento ya que se encontró un problema en uno de ellos y se comenzó con la conexión entre la aplicación móvil y el servidor.
 
+* Durante la última semana, en lo que el servidor respecta, se modificaron e implementaron algunos métodos en el Api Rest como los que estaban relacionados con las recomendaciones, las notificaciones, etc.
+
 Link del proyecto en Jira: https://joseandres216.atlassian.net/secure/RapidBoard.jspa?rapidView=3&projectKey=CT&view=planning.nodetail&selectedIssue=CT-11&issueLimit=100
